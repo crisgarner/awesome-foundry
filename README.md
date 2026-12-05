@@ -110,6 +110,8 @@ Solidity templates, libraries or utilities that use Foundry.
 - [Diamond-Foundry](https://github.com/FydeTreasury/Diamond-Foundry) - Foundry implementation of EIP2535 Diamond standard. 
 - [balance-snapshot](https://github.com/pilagod/balance-snapshot) - A Solidity library to improve balance change check in Foundry tests.
 - [Cannon](https://usecannon.com/) - Continuous configuration automation & development cli multi-tool. Like Terraform, Docker and NPM for Ethereum.
+- - [ERC-4337 AI Agent Wallet Guardrails](https://github.com/fonecc/erc4337-agent-wallet-guardrails) - Minimal Foundry reference and test suite for bounded AI agent payment permissions, spending caps, and on-chain revocation.
+  - 
 
 
 
