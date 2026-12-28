@@ -144,6 +144,7 @@ Solidity templates, libraries or utilities that use Foundry.
 - [Art Gobblers](https://github.com/artgobblers/art-gobblers) - Contracts for
   Art Gobblers, the self-sustaining art factory, with custom ERC721
   implementation with VRGDAs, GOO integration and differential fuzzing.
+- [ChronoRaid Arena](https://github.com/chronoslabdev/chronoraidarena) - Dual-chain boss raid settlement vault, EIP-712 airdrop escrow, and pull-from-funder batch disperser contracts verified with 10,000-run Foundry invariant fuzzing.
 - [OpenSea Seaport](https://github.com/ProjectOpenSea/seaport) - Seaport is a new marketplace protocol for safely and efficiently buying and selling NFTs.
 - [Optimism Contracts Bedrock](https://github.com/ethereum-optimism/optimism/tree/develop/packages/contracts-bedrock) - This package contains the smart contracts that compose the on-chain component of Optimism's upcoming Bedrock upgrade.
 - [MapleLoan](https://github.com/maple-labs/loan) - Set of contracts to facilitate on-chain Loans between Maple Finance Pools and institutional borrowers.
